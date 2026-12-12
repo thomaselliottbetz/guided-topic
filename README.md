@@ -1,6 +1,6 @@
 # Guided Topic
 
-> **Archived project.** Kept as a portfolio piece; dependencies are pinned and not updated, so some have known vulnerabilities. Not intended for production use.
+> **Archived project.** Kept as a portfolio piece; dependencies are pinned and not updated. Not intended for production use.
 
 Guided Topic is a Flask application that turns instructional videos into interactive lessons. Educators can upload primary content, schedule checkpoints, and branch into remedial clips so learners receive timely feedback before resuming the main video.
 
