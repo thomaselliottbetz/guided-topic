@@ -206,4 +206,12 @@ The codebase emphasizes maintainability with:
 - Clear variable naming and consistent patterns
 - Security-focused comments explaining authentication and authorization flows
 
+## Security Scanning
+
+[bandit](https://bandit.readthedocs.io/) (Python static analysis) runs in CI on every push and pull request, and fails the build on any finding of medium severity or higher. Run it locally with:
+
+```bash
+bandit -r guidedtopic wsgi.py -ll
+```
+
 © 2025 Thomas Betz — MIT License
