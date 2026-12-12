@@ -197,6 +197,8 @@ pytest tests/test_oauth.py
 
 The test suite includes OAuth authentication tests that verify user creation, account linking, and provider-specific metadata handling.
 
+The suite runs in CI (Python 3.12) on every push and pull request to `main`.
+
 ## Code Quality
 
 The codebase emphasizes maintainability with:
